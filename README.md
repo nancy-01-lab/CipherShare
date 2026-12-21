@@ -1,45 +1,97 @@
 # CipherShare
 
-A document sharing web application built with Java and Spring Boot.
+### A Secure File-Sharing Platform
 
-## About
+CipherShare is a secure file-sharing platform I am developing to explore how shared digital information can remain under the control of its owner.
 
-CipherShare is a project I developed to make uploading, managing, and sharing documents between registered users easier.
+The project focuses on two important aspects of controlled file sharing: restricting access to intended recipients and allowing previously granted access to be revoked.
 
-I wanted to build something practical while learning more about backend development, database management, authentication, and secure application design.
+## The Problem
 
-## Features
+Sharing files online is convenient, but unrestricted sharing links can create challenges around access control.
 
-- User registration and login
-- Document upload and management
-- Sharing documents with registered users
-- Viewing received shared documents
-- User authentication and protected endpoints
-- Activity tracking
+When a file is shared through a link that can be forwarded, the original sender may have limited control over who can access the information.
 
-## Technologies Used
+This raises an important question:
 
-- Java
-- Spring Boot
-- PostgreSQL
-- HTML
-- CSS
-- JavaScript
-- Maven
+How can file-sharing systems give senders greater control over who can access shared information, including after it has been shared?
 
-## Running Locally
+CipherShare is my attempt to explore this problem through application development.
 
-1. Clone this repository.
-2. Create a PostgreSQL database named `ciphershare1`.
-3. Configure your database credentials using environment variables.
-4. Open the backend Maven project in IntelliJ IDEA.
-5. Run the Spring Boot application.
-6. Open the frontend using a local web server.
+## Project Objectives
 
-## Screenshots
+CipherShare is being developed around the following objectives:
 
-Screenshots of the application will be added here.
+- Support controlled file sharing.
+- Restrict access to intended recipients.
+- Give the sender greater control over shared-file access.
+- Explore the ability to revoke previously granted access.
+- Reduce the risks associated with unrestricted sharing.
+- Encourage more responsible handling of digital information.
 
-## Project Status
+## Key Design Concepts
 
-Core features, including registration, login, document upload, and document sharing, have been implemented and tested locally. Further testing and deployment are ongoing.
+### 1. Restricted Recipient Access
+
+The project is designed around the idea that shared files should be accessible to intended recipients rather than automatically available to anyone who obtains a general sharing link.
+
+### 2. Access Revocation
+
+An important design objective is to allow the sender to withdraw access that was previously granted.
+
+This addresses a limitation of ordinary file-sharing approaches in which access may continue after a link has been distributed.
+
+### 3. Controlled Information Sharing
+
+CipherShare explores the relationship between usability, access control, and the protection of shared digital information.
+
+## Development Status
+
+CipherShare is an ongoing project.
+
+The project objectives and intended features are documented here. Individual features should be considered implemented only when they are present and working in the current application.
+
+## Technologies
+
+The implementation technologies will be documented here once confirmed against the actual project source code.
+
+## Security Considerations
+
+The project is being developed with attention to the importance of:
+
+- Restricting access to intended recipients.
+- Managing access permissions.
+- Considering the consequences of sharing links.
+- Allowing access to be withdrawn.
+- Handling shared information responsibly.
+
+These are design considerations and objectives. They should not be interpreted as evidence that every security mechanism has already been implemented.
+
+## Learning Objectives
+
+Through CipherShare, I aim to develop a stronger practical understanding of:
+
+- Secure application design.
+- Access-control concepts.
+- File-sharing systems.
+- Information protection.
+- Application and database components.
+- The challenges of maintaining control over shared digital information.
+
+## Future Development
+
+As development progresses, this documentation will be updated to describe:
+
+- Implemented functionality.
+- Features currently under development.
+- Technical architecture.
+- Technologies and dependencies.
+- Setup and usage instructions.
+- Testing and security considerations.
+
+## Author
+
+**Nancy Umeh**
+
+Computer Science Student | Cybersecurity
+
